@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Farid</title>
+
+  <style>
+    body {
+      background-color: #086122;
+      color: #e5e5e5;
+      font-family: Poppins, sans-serif;
+      margin: 0;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+
+    nav a {
+      color: #e5e5e5;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #A3D78A;
+    }
+
+    h2 {
+      text-align: center;
+      color: #A3D78A;
+      margin: 40px 0;
+    }
+
+    .project-list {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #A3D78A;
+    }
+
+    button {
+      background-color: #A3D78A;
+      border: none;
+      padding: 8px 16px;
+      color: #fff;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #0088cc;
+    }
+
+    footer {
+      background-color: #1a1a1a;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+/* RESPONSIVE TABLET */
+    @media (max-width: 300px) {
+      .nav-links a {
+        font-size: 14px;
+      }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tentang.html">Tentang Saya</a>
+    <a href="portofolio.html">Portofolio</a>
+  </nav>
+</header>
+
+<h2>Project Saya</h2>
+
+<div class="project-list">
+  
+  
+ <!-- Project 1 -->
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg"
+         alt="TikTok Logo" width="80" style="margin-bottom: 10px;">
+    <h3>Project 1</h3>
+    <a href="https://www.tiktok.com/@y44nzz_03?_r=1&_t=ZS-91u85ckF0PS">Lihat Detail</a>
+  </div>
+
+  <!-- Project 2 -->
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"
+         alt="Telegram Logo" width="80" style="margin-bottom: 10px;">
+    <h3>Project 2</h3>
+    <a href="https://telegram.org">Lihat Detail</a>
+  </div>
+
+  <!-- Project 3 -->
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg"
+         alt="Instagram Logo" width="80" style="margin-bottom: 10px;">
+    <h3>Project 3</h3>
+    <a href="https://www.instagram.com" target="_blank" class="btn">Lihat Detail</a>
+  </div>
+
+  <!-- Project 4 -->
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg"
+         alt="YouTube Logo" width="100" style="margin-bottom: 10px;">
+    <h3>Project 4</h3>
+    <a href="https://www.youtube.com" target="_blank" class="btn">Lihat Detail</a>
+  </div>
+
+</div>
+
+<footer>
+  © Farid yanuwar
+</footer>
+
+</body>
+</html>
